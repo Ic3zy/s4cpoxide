@@ -1,0 +1,8 @@
+
+[target.x86_64-pc-windows-msvc]
+linker = "rust-lld.exe"
+
+rustflags = [
+    "-C", "target-feature=+crt-static",
+    "-C", "control-flow-guard=no"
+]
